@@ -61,7 +61,7 @@ Download the WireGuard app on your phone and use the QR code scanner to scan one
       
 Activate the VPN on the app in order to turn it on
       
-## To test the VPN on your personal computer:
+### To test the VPN on your personal computer:
       
 Begin by using the command _cd wireguard_
       
