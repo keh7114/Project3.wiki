@@ -51,8 +51,10 @@ _services:_
 
 Make sure to update TZ to reflect your current timezone as well as update the serverURL to your droplet's public IP address.
       
-      Make sure to update TZ to reflect your current timezone as well as update the serverURL to your droplet's public IP address.
-      
+Finally press control + X + Y to save the file and press enter to exit
+
+Now, we enter into wireguard by using the command _cd ~/wireguard/_
+     
       Finally press control + X + Y to save the file and press enter to exit
       
       Now, we enter into wireguard by using the command _cd ~/wireguard/_
