@@ -48,6 +48,8 @@ _services:_
       _- SYS_MODULE_
     _sysctls:_
       _- net.ipv4.conf.all.src_valid_mark=1_
+
+Make sure to update TZ to reflect your current timezone as well as update the serverURL to your droplet's public IP address.
       
       Make sure to update TZ to reflect your current timezone as well as update the serverURL to your droplet's public IP address.
       
