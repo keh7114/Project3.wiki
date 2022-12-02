@@ -54,32 +54,28 @@ Make sure to update TZ to reflect your current timezone as well as update the se
 Finally press control + X + Y to save the file and press enter to exit
 
 Now, we enter into wireguard by using the command _cd ~/wireguard/_
-     
-      Finally press control + X + Y to save the file and press enter to exit
+           
+To view the QR codes, use the command _docker-compose logs -f wireguard_
       
-      Now, we enter into wireguard by using the command _cd ~/wireguard/_
+Download the WireGuard app on your phone and use the QR code scanner to scan one of the QR codes
       
-      To view the QR codes, use the command _docker-compose logs -f wireguard_
+Activate the VPN on the app in order to turn it on
       
-      Download the WireGuard app on your phone and use the QR code scanner to scan one of the QR codes
+## To test the VPN on your personal computer:
       
-      Activate the VPN on the app in order to turn it on
+Begin by using the command _cd wireguard_
       
-      ## To test the VPN on your personal computer:
+Next cd into the config file by using _cd config_
       
-      Begin by using the command _cd wireguard_
+Lastly, enter into the peer_pc1/ file by using the command _cd peer_pc1/_
       
-      Next cd into the config file by using _cd config_
+Once you are into those files you can use _cat peer_pc1.conf_
       
-      Lastly, enter into the peer_pc1/ file by using the command _cd peer_pc1/_
+After all of the information is done being printed, copy and paste it into your preferred text editor and save the file with the name of your choice ending in .conf
       
-      Once you are into those files you can use _cat peer_pc1.conf_
+Place that new .conf file into Wireguard and your VPN is complete all you need to do is activate it
       
-      After all of the information is done being printed, copy and paste it into your preferred text editor and save the file with the name of your choice ending in .conf
-      
-      Place that new .conf file into Wireguard and your VPN is complete all you need to do is activate it
-      
-      To test that your VPN works on both your phone and computer, visit IPLeak.com in your web browser.
+To test that your VPN works on both your phone and computer, visit IPLeak.com in your web browser.
 
       
 ![IMG_3350](https://user-images.githubusercontent.com/60195646/205404333-bfa3797b-a45e-46f4-814b-cd0b68c2724c.jpeg)
